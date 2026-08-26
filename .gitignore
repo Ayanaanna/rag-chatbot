@@ -1,0 +1,22 @@
+# Python virtual environment
+rag-project/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+rag-project/.env
+
+# ChromaDB
+rag-project/chroma_db/
+
+# React dependencies
+frontend/node_modules/
+
+# React build
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
