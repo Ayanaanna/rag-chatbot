@@ -7,9 +7,18 @@ __pycache__/
 
 # Secrets
 rag-project/.env
+frontend/.env
 
 # ChromaDB
 rag-project/chroma_db/
+
+# Uploaded documents
+rag-project/documents/
+
+# Generated visuals/images
+rag-project/visuals/
+rag-project/pdf_images/
+rag-project/page_*.png
 
 # React dependencies
 frontend/node_modules/

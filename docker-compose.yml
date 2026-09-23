@@ -1,0 +1,23 @@
+services:
+
+  backend:
+    build:
+      context: ./rag-project
+    container_name: rag-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./rag-project/.env
+    volumes:
+      - ./rag-project/chroma_db:/app/chroma_db
+      - ./rag-project/documents:/app/documents
+      - ./rag-project/visuals:/app/visuals
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: rag-frontend
+    ports:
+    - "80:80"
+    depends_on:
+      - backend
